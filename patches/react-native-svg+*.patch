@@ -1,0 +1,13 @@
+--- a/node_modules/react-native-svg/common/cpp/react/renderer/components/rnsvg/RNSVGLayoutableShadowNode.cpp
++++ b/node_modules/react-native-svg/common/cpp/react/renderer/components/rnsvg/RNSVGLayoutableShadowNode.cpp
+@@ -28,8 +28,8 @@ void RNSVGLayoutableShadowNode::layout(LayoutContext layoutContext) {
+ 
+ void RNSVGLayoutableShadowNode::layoutTree(LayoutContext layoutContext) {
+   auto &style = yogaNode_.getStyle();
+-  style.setDimension(yoga::Dimension::Width, yoga::StyleSizeLength::points(0));
+-  style.setDimension(yoga::Dimension::Height, yoga::StyleSizeLength::points(0));
++  style.setDimension(yoga::Dimension::Width, yoga::StyleLength::points(0));
++  style.setDimension(yoga::Dimension::Height, yoga::StyleLength::points(0));
+ 
+   layout(layoutContext);
+ }
